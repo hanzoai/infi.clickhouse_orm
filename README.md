@@ -3,6 +3,8 @@
 Introduction
 ============
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/infi.clickhouse_orm&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/infi.clickhouse_orm&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/infi.clickhouse_orm&ref=main&action=deploy)
+
 This project is simple ORM for working with the [ClickHouse database](https://clickhouse.yandex/).
 It allows you to define model classes whose instances can be written to the database and read from it.
 
